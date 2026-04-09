@@ -1,0 +1,6 @@
+age,income,education,target
+25,50000,Bachelor,Yes
+30,70000,Master,No
+22,30000,HighSchool,Yes
+35,80000,Master,No
+28,60000,Bachelor,Yes
